@@ -1,0 +1,15 @@
+# Build outputs & binaries (uploaded via GitHub Releases)
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.apk
+*.zip
+
+# Bridge runtime state & secrets (never commit!)
+pc-bridge/data/
+pc-bridge/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
